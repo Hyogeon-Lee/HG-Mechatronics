@@ -5,10 +5,6 @@ function [Nturn, fillfactor] = coilTurn(dx, dy, awg)
     % 사용법    : [Nturn, fillfactor] = coilTurn(dx, dy, awg)
     % 의존성    : 없음
     %
-    % COILTURN  사각 단면(dx x dy)과 AWG 규격에 대한 코일 권선수 추정
-    %
-    %   [Nturn, fillfactor] = coilTurn(dx, dy, awg)
-    %
     %   입력:
     %     dx  - 코일 단면 가용 폭   (mm)
     %     dy  - 코일 단면 가용 높이 (mm)
